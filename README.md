@@ -1,4 +1,4 @@
-# Prognozowanie zapotrzebowania i optymalizacja zapasów w aptece (IRPD)
+# Prognozowanie zapotrzebowania i optymalizacja zapasów w aptece (IRPD) w latach 2023-2025
 
 Projekt z zakresu uczenia maszynowego (Machine Learning), którego celem jest prognozowanie popytu na produkty apteczne w horyzoncie **4 tygodni** oraz wyznaczanie optymalnych poziomów zapasów magazynowych w celu minimalizacji braków (*stockouts*) przy jednoczesnym unikaniu nadmiernego zatowarowania (*overstocking*).
 
