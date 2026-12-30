@@ -45,7 +45,7 @@ Projekt realizowany jest w następujących krokach:
    * Ewaluacja biznesowa: sprawdzenie, czy proponowane poziomy pozwalają ograniczyć braki magazynowe bez zamrażania kapitału w zbyt dużych zapasach.
 
 
-##  Struktura repozytorium *(sugerowana)*
+##  Struktura repozytorium 
 
 ```text
 ├── data/               # Dane surowe i przetworzone (niecommitowane ze względu na rozmiar)
